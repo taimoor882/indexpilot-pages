@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taimoor882.github.io/indexpilot-pages/sitemap.xml
