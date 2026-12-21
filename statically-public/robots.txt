@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cdn.statically.io/gh/taimoor882/indexpilot-pages/main/statically-public/sitemap.xml
