@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rawcdn.githack.com/taimoor882/indexpilot-pages/main/githack-public/sitemap.xml
